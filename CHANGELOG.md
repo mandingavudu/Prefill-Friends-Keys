@@ -1,3 +1,7 @@
+# 1.1.6
+
+- update Retail interface versions (#3)
+
 # 1.1.5
 
 - Declare support for Retail 12.1.5 (`120105`) and use Retail terminology in the README.
